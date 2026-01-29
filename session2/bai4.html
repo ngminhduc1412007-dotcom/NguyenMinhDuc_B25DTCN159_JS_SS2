@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bai 4</h1>
+    <script>
+        let bookName = prompt("Nhap ten sach");
+        let name = prompt("Nhap ten nguoi muon");
+        let like = prompt("Nhap muc do yeu thich tu 1 - 5");
+        like = Number(like);
+        if (like === 5 || like === 4){
+            console.log("Đây là cuốn sách yêu thích của bạn, hãy đọc ngay!");
+        }else if (like === 3){
+            console.log("Sách này khá ổn, có thể mượn");
+        }else if (like === 2 || like === 1){
+            console.log("Sách này bạn có thể cân nhắc mượn lại sau");
+        }else {
+            console.log("Hay nhap so tu 1 den 5 de danh gia muc do yeu thich")
+        }
+    </script>
+</body>
+</html>

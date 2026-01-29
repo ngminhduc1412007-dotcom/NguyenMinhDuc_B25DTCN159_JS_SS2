@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bai 6</h1>
+    <script>
+        let bookName = prompt("Nhap ten sach");
+        let name = prompt("Nhap ten nguoi muon")
+        let bookCondition = prompt("Nhap trang thai sach");
+        bookCondition = bookCondition.trim().toLowerCase();
+        let day = prompt("Nhap so ngay muon");
+        day = Number(day);
+        let card = prompt("Ban co the thu vien khong");
+        card = card.trim().toLowerCase();
+        let hasCard = (card === "co" || card === "có");
+        if ((bookCondition == "có sẵn" || bookCondition == "co san") && hasCard){
+            console.log("Chuc mung, ban co the muon sach nay");
+        } else if ((bookCondition == "đã mượn" || bookCondition == "da muon") && day < 30) {
+            if (hasCard) {
+                console.log("Sach dang duoc muon, vui long doi den khi tra lai");
+            } else {
+                console.log("Ban khong the muon sach neu khong co the thu vien")
+            }
+        } else if (bookCondition === "khong co san" || bookCondition === "không có sẵn") {
+            console.log("Sach nay hien tai khong co san trong thu vien, ban co the dang ky muon sau");
+        } else {
+            console.log("Thong tin khong hop le, vui long nhap lai");
+        }
+    </script>
+</body>
+</html>

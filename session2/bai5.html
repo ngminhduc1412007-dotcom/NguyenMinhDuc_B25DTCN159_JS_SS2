@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bai 5</h1>
+    <script>
+        let bookName = prompt("Nhap ten sach");
+        let bookCondition = prompt("Nhap trang thai sach");
+        let year = prompt("Nhap nam xuat ban");
+        bookCondition = bookCondition.trim().toLowerCase();
+        year = Number(year);
+        let ageBook = 2026 - year;
+        if ((bookCondition === "có sẵn" || bookCondition === "co san") && ageBook > 5) {
+            console.log("Sach nay co san nhung da lau nam");
+        } else if ((bookCondition === "có sẵn" || bookCondition === "co san") && ageBook <= 5){
+            console.log("Sach nay moi va co san de muon");
+        } else if ((bookCondition === "đã mượn" || bookCondition === "da muon") && ageBook <= 10){
+            console.log("Sach nay da muon nhung kha moi, co the muon lai sau");
+        } else if ((bookCondition === "đã mượn" || bookCondition === "da muon") && ageBook > 10){
+            console.log("Sach nay da muon va kha cu");
+        } else {
+            console.log("Khong thoa man dieu kien tim sach");
+        }
+    </script>,
+</body>
+</html>

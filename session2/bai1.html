@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bai 1</h1>
+    <script>
+        let bookName = prompt("Nhap ten sach");
+        let author = prompt("Nhap ten tac gia");
+        let year = prompt("Nhap nam xuat ban");
+        year = Number(year);
+        let ageBook = 2026 - year;
+        ageBook = Number(ageBook);
+        if (ageBook === 0 ) {
+            console.log("Day la sach moi!");
+        } else if (ageBook <= 5 && ageBook > 0 ) {
+            console.log("Sach kha moi");
+        } else {
+            console.log("Sach da cu");
+        }
+    </script>  
+</body>
+</html>

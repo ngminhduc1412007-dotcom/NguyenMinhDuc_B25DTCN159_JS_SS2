@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bai 3</h1>
+    <script>
+        let bookName = prompt("Nhap ten sach");
+        let bookGenre = prompt("Nhap the loai sach");
+        let bookCondition = prompt("Nhap tinh trang sach");
+        bookGenre = bookGenre.trim().toLowerCase();
+        bookCondition = bookCondition.trim().toLocaleLowerCase();
+        if (bookGenre === "khoa học" || bookGenre === "lịch sử") {
+            if (bookCondition == "có sẵn" || bookCondition == "co san") {
+                console.log("Sach nay co san trong thu vien");
+            } else if (bookCondition === "đã mượn" || bookCondition === "da muon") {
+                console.log("Sach nay da duoc muon");
+            } else {
+                console.log("Vui long nhap lai");
+            }
+        } else if (bookGenre == "văn học" || bookGenre == "truyện") {
+            console.log("Sach nay co the doc giai tri");
+        } else {
+            console.log("Khong co the loai sach can tim");
+        }
+    </script>
+</body>
+</html>
